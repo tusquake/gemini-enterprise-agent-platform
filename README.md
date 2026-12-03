@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/logo.svg" alt="GEAP: Gemini Enterprise Agent Platform" width="600"><br>
+  <img src="assets/banner.jpg" alt="GEAP: Gemini Enterprise Agent Platform" width="800"><br>
   GEAP Study Guide: Kubernetes Investigation Agent
 </h1>
 
