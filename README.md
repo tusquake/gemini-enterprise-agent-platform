@@ -1,4 +1,7 @@
-# GEAP Study Guide: Kubernetes Investigation Agent
+<h1 align="center">
+  <img src="assets/logo.svg" alt="GEAP: Gemini Enterprise Agent Platform" width="600"><br>
+  GEAP Study Guide: Kubernetes Investigation Agent
+</h1>
 
 From a bare local agent loop to a production-ready Kubernetes investigation agent with Gemini, Agents CLI, and ADK.
 

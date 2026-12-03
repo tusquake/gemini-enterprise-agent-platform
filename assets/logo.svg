@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200" role="img" aria-labelledby="t d">
+  <title id="t">GEAP: Gemini Enterprise Agent Platform</title>
+  <desc id="d">Logo with an agent node connected to a hexagonal cluster, beside the text GEAP.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4285F4"/>
+      <stop offset="0.55" stop-color="#9B72CB"/>
+      <stop offset="1" stop-color="#D96570"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="200" rx="24" fill="#0F172A"/>
+  <!-- icon: cluster hexagon with central agent node -->
+  <g transform="translate(100 100)" fill="none" stroke="url(#g)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="0,-62 54,-31 54,31 0,62 -54,31 -54,-31"/>
+    <line x1="0" y1="0" x2="0" y2="-62"/>
+    <line x1="0" y1="0" x2="54" y2="31"/>
+    <line x1="0" y1="0" x2="-54" y2="31"/>
+    <circle cx="0" cy="0" r="16" fill="url(#g)" stroke="none"/>
+    <circle cx="0" cy="-62" r="7" fill="#0F172A"/>
+    <circle cx="54" cy="31" r="7" fill="#0F172A"/>
+    <circle cx="-54" cy="31" r="7" fill="#0F172A"/>
+  </g>
+  <!-- wordmark -->
+  <text x="200" y="112" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" letter-spacing="4" fill="url(#g)">GEAP</text>
+  <text x="203" y="152" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#CBD5E1">Gemini Enterprise Agent Platform</text>
+  <text x="203" y="180" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#94A3B8">Build · Deploy &amp; Scale · Govern · Optimize</text>
+</svg>
